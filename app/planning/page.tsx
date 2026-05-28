@@ -8,23 +8,28 @@ const tabs = [
     label: familyConfig.childA,
     value: "child-a",
     content: (
-      <FullScreenImage image="planning-child-a" alt={`Planning ${familyConfig.childA}`} />
+      <div className="space-y-4">
+        <div className="flex justify-center">
+          <WeekBadge />
+        </div>
+        <FullScreenImage image="planning-child-a" alt={`Planning ${familyConfig.childA}`} />
+      </div>
     ),
   },
   {
     label: familyConfig.childB,
     value: "child-b",
-    content: <FullScreenImage image="planning-child-b" alt={`Planning ${familyConfig.childB}`} />,
+    content: (
+      <div className="space-y-4">
+        <div className="flex justify-center">
+          <WeekBadge />
+        </div>
+        <FullScreenImage image="planning-child-b" alt={`Planning ${familyConfig.childB}`} />
+      </div>
+    ),
   },
 ];
 
-const Page = () => (
-  <div className="space-y-4">
-    <div className="flex justify-center">
-      <WeekBadge />
-    </div>
-    <GenericTabs tabs={tabs} defaultTab="child-a" />
-  </div>
-);
+const Page = () => <GenericTabs tabs={tabs} defaultTab="child-a" />;
 
 export default Page;
