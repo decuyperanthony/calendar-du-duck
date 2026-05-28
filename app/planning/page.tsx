@@ -1,5 +1,6 @@
 import { FullScreenImage } from "@/components/common/full-screen-image";
 import { GenericTabs } from "@/components/common/generic-tabs";
+import { WeekBadge } from "@/components/common/week-badge";
 import { familyConfig } from "@/lib/family-config";
 
 const tabs = [
@@ -17,6 +18,16 @@ const tabs = [
   },
 ];
 
-const Page = () => <GenericTabs tabs={tabs} defaultTab="child-a" />;
+const Page = () => (
+  <GenericTabs
+    tabs={tabs}
+    defaultTab="child-a"
+    subHeader={
+      <div className="flex justify-center">
+        <WeekBadge />
+      </div>
+    }
+  />
+);
 
 export default Page;
