@@ -69,8 +69,8 @@
       "child-b": "Enfant 2"
     },
     "child-b": {
-      "1": { "activity": "Foot - Entrainement", "date": "mardi 19H à 20H30" },
-      "2": { "activity": "Foot - Entrainement", "date": "mercredi 16H30 à 18H" },
+      "1": { "activity": "Foot - Entrainement", "date": "lundi 19H à 20H30" },
+      "2": { "activity": "Foot - Entrainement", "date": "mercredi 17H15 à 18H30" },
       "3": { "activity": "Foot - Match", "date": "Samedi" },
       "4": { "activity": "Ping pong - Entrainement", "date": "Samedi 16H30 à 18H" }
     },

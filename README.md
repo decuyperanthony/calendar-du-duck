@@ -174,8 +174,8 @@ INSERT INTO passation_items (child, label, sort_order) VALUES
 -- Seed: default activities
 INSERT INTO activities (child, activity, schedule, sort_order) VALUES
   ('child-a', 'Ping pong - Entrainement', 'Samedi 16H30 à 18H', 0),
-  ('child-b', 'Foot - Entrainement', 'mardi 19H à 20H30', 0),
-  ('child-b', 'Foot - Entrainement', 'mercredi 16H30 à 18H', 1),
+  ('child-b', 'Foot - Entrainement', 'lundi 19H à 20H30', 0),
+  ('child-b', 'Foot - Entrainement', 'mercredi 17H15 à 18H30', 1),
   ('child-b', 'Foot - Match', 'Samedi', 2),
   ('child-b', 'Ping pong - Entrainement', 'Samedi 16H30 à 18H', 3);
 ```
