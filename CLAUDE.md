@@ -30,7 +30,6 @@ app/
 ├── planning/           # School schedule images
 ├── activites/          # Kids activities - CRUD from DB (football, ping-pong)
 ├── passation/          # Handoff checklist - CRUD from DB
-├── heure-arrivee/      # School arrival times
 └── layout.tsx          # Root layout with Menu
 
 components/

@@ -8,8 +8,7 @@
       "weeks": "Semaines",
       "planning": "Plannings",
       "activities": "Activités",
-      "handover": "Passation",
-      "arrival-time": "Heure d'arrivée"
+      "handover": "Passation"
     },
     "week": {
       "EVEN": "A",
@@ -32,23 +31,6 @@
       "holiday-printemps": "Vacances de printemps",
       "holiday-ascension": "Pont de l'Ascension",
       "holiday-ete": "Vacances d'été"
-    }
-  },
-  "school-schedule": {
-    "class": "Cours",
-    "title": "Titre",
-    "arrival": "Arrivée",
-    "arrival-hour": "Heure d'arrivée en cours",
-    "schedules": {
-      "1": { "courseTime": "8h00", "arrivalTime": "7h57", "label": "Cours" },
-      "2": { "courseTime": "8h58", "arrivalTime": "8h55", "label": "Cours" },
-      "3": { "courseTime": "10h08", "arrivalTime": "10h05", "label": "Cours" },
-      "4": { "courseTime": "11h06", "arrivalTime": "11h03", "label": "Cours" },
-      "5": { "courseTime": "12h01", "arrivalTime": "11h58", "label": "Déjeuner" },
-      "6": { "courseTime": "13h21", "arrivalTime": "13h18", "label": "Cours" },
-      "7": { "courseTime": "14h29", "arrivalTime": "14h26", "label": "Cours" },
-      "8": { "courseTime": "15h39", "arrivalTime": "15h36", "label": "Cours" },
-      "9": { "courseTime": "16h37", "arrivalTime": "16h34", "label": "Cours" }
     }
   },
   "passation": {

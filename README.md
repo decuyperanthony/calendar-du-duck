@@ -77,7 +77,6 @@ app/
 ├── activites/             # Per-child activity management with inline CRUD
 ├── passation/             # Handoff checklist with add/remove
 ├── planning/              # Zoomable school schedule images
-├── heure-arrivee/         # School arrival times reference
 └── layout.tsx             # Root layout: i18n, PWA, navigation
 
 components/
